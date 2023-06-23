@@ -11,7 +11,7 @@ Une fois que vous avez identifié le modèle de votre caméra, vous pouvez tél�
 
 Modèle de produit: MJSXJ02CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](http://cdn.cnbj2.fds.api.mi-img.com/chuangmi-cdn/product/ipc009/firmware/IPC009_4.0.9_0409.zip)
 
-Modèle de produit: MJSXJ05CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](http://cdn.cnbj2.fds.api.mi-img.com/chuangmi-cdn/product/ipc019/firmware/IPC019_4.0.9_0426.zip)
+Modèle de produit: MJSXJ05CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](https://github.com/oOMikaOoc/Update-XIAOMI-Camera/blob/main/IPC019_4.0.9_0426.zip)
 
 
 ## Installation du firmware
