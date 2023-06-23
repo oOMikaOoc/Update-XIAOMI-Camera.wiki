@@ -9,7 +9,7 @@ Chaque modèle de caméra a un firmware spécifique, il est donc essentiel d'ide
 ## Téléchargement du firmware
 Une fois que vous avez identifié le modèle de votre caméra, vous pouvez télécharger le firmware correspondant. Assurez-vous de télécharger le bon firmware pour votre modèle spécifique de caméra car ils ne sont pas interchangeables. Voici quelques liens de téléchargement de firmware pour différents modèles de caméras Xiaomi:
 
-Modèle de produit: MJSXJ02CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](http://cdn.cnbj2.fds.api.mi-img.com/chuangmi-cdn/product/ipc009/firmware/IPC009_4.0.9_0409.zip)
+Modèle de produit: MJSXJ02CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](https://github.com/oOMikaOoc/Update-XIAOMI-Camera/blob/main/IPC009_4.0.9_0409.zip)
 
 Modèle de produit: MJSXJ05CM Xiaomi Smart Camera PTZ Version: [Télécharger ici](https://github.com/oOMikaOoc/Update-XIAOMI-Camera/blob/main/IPC019_4.0.9_0426.zip)
 
