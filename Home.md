@@ -20,3 +20,7 @@ Après avoir téléchargé le firmware, la prochaine étape est de l'installer s
 
 ## Conclusion
 La mise à jour du firmware de votre caméra de sécurité Xiaomi est un processus simple mais essentiel pour garantir que votre système de sécurité fonctionne à son meilleur. En suivant ce guide, vous devriez être en mesure de mettre à jour votre caméra sans problème. Cependant, si vous rencontrez des difficultés, n'hésitez pas à contacter le support client de Xiaomi pour obtenir de l'aide.
+
+
+## Hacks des Caméras
+Mi Camera Hacks (MJSXJ05CM) [voir ici](https://github.com/cmiguelcabral/mjsxj05cm-hacks#downgrade-the-firmware)
